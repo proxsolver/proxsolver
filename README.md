@@ -12,7 +12,7 @@
 
 | Project | What it is | Status |
 |---|---|---|
-| **[LineCare](https://github.com/proxsolver/linecare-showcase)** | Endpoint visibility and vulnerability triage for small manufacturers' Windows PCs, built so a plant without a security team can see risk and act on it | Working MVP · Finalist, Technology Commercialization BM Competition 2026 |
+| **[LineCare](https://iax.kr)** | Endpoint visibility and vulnerability triage for small manufacturers' Windows PCs, built so a plant without a security team can see risk and act on it | Working MVP · Finalist, Technology Commercialization BM Competition 2026 |
 | **[DeckFlip](https://deckflip.net)** | AI presentation platform: generate an HTML deck from a topic, then edit it by clicking and re-prompting | COO · Finalist, GRAVITY 2026 (joint startup competition of Korea's four science and technology institutes) |
 | **[startup-help](https://github.com/proxsolver/startup-help)** | Static guide and browser-only expense tool for government startup-grant participants | Static site on GitHub Pages |
 | **[MarkNote](https://github.com/proxsolver/MarkNote)** | Native macOS Markdown viewer and editor, AppKit only, fully offline | Open source |
